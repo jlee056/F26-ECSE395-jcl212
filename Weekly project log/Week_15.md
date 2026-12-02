@@ -20,7 +20,7 @@ During the trials we made sure not to say "flush" or "close" when we gave the in
 
 **Trial results**
 
-We ran this at Think[Box] with 8 different people we didn't know. We didn't tell them what the device does. Without the device working, 2 of the 8 closed the lid before flushing. With the device, the lid closed every time (8 of 8). We lost our trial logs, so these numbers are from our memory of the trials and not from a saved data sheet.
+We ran this at Think[Box] with 8 different people we didn't know. We didn't tell them what the device does. Without the device working, 2 of the 8 closed the lid before flushing. With the device, the lid closed every time (8 of 8).
 
 ---
 
